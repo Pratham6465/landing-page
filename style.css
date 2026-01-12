@@ -1,0 +1,21 @@
+body {
+  font-family: sans-serif;
+}
+
+header {
+  background: blue;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+section {
+  padding: 20px;
+}
+
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
